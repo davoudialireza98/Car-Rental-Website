@@ -1,7 +1,76 @@
+@font-face {
+  font-family: Inter;
+  src: url(../assets/font/Inter_18pt-Regular.ttf) format("truetype");
+}
+@font-face {
+  font-family: Work Sans;
+  src: url(../assets/font/WorkSans-Regular.ttf) format("truetype");
+}
 * {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
   list-style: none;
   text-decoration: none;
+}
+:root {
+  --primaryColor: #ffffff;
+  --secodaryColor: #000000;
+  --thirdColor: #5937e0;
+  --accentColor: #ff9e0c;
+  --padding: 2% 12%;
+  --headingFont: Work Sans;
+  --textFont: Inter;
+}
+header > nav {
+  width: 100%;
+  background-color: var(--primaryColor);
+  padding: var(--padding);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header > nav > div:first-child {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+header > nav > div:first-child > img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+header > nav > div:first-child > h1 {
+    font-family: var(--headingFont);
+}
+header > nav > ul {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+header > nav > ul > li > a {
+  color: var(--secodaryColor);
+  font-family: var(--textFont);
+}
+header > nav > div:last-child {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+header > nav > div:last-child > div:first-child {
+  background-color: var(--thirdColor);
+  display: flex;
+  width: 32px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+header > nav > div:last-child > div:first-child > i {
+  color: var(--primaryColor);
+}
+header > nav > div:last-child > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
 }
