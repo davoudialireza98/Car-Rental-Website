@@ -16,7 +16,7 @@
   --thirdColor: #5937e0;
   --accentColor: #ff9e0c;
   --padding: 0 12%;
-  --margin: 1rem 0;
+  --margin: 2rem 0;
 }
 header > nav {
   width: 100%;
@@ -139,4 +139,55 @@ header > nav > div:last-child > div:last-child {
   border-radius: 0.5rem;
   color: var(--primaryColor);
   cursor: pointer;
+}
+.information {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding: var(--padding);
+  margin: var(--margin);
+}
+.information > div:first-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+.information > div:first-child > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+  cursor: pointer;
+}
+.information > div:first-child > img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  object-position: center;
+}
+.information > div:last-child {
+  display: flex;
+  gap: 3rem;
+  padding: 0 4%;
+}
+.information > div:last-child > ul {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+.information > div:last-child > ul > li {
+  list-style: square;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.information > div:last-child > ul > li > h5 {
+  font-size: 1.5rem;
+}
+.information > div:last-child > ul > li > p {
+  font-size: 0.8rem;
+  opacity: 0.7;
+  text-align: justify;
 }
