@@ -545,18 +545,73 @@ header > nav > div:last-child > div:last-child {
 
 .faq {
   width: 100%;
-  height: 50svh;
-  padding: var(--padding);
+  height: auto;
+  padding: 3.75rem 5%;
   margin: var(--margin);
 }
 
 .faq-content {
-  height: 100%;
+  height: auto;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 2rem;
+  gap: 1.5rem;
 }
+
+.faq-content > h2 {
+  margin-bottom: 1rem;
+  font-size: 3rem;
+  text-align: center;
+}
+
+.faq-content > div {
+  width: 100%;
+}
+
+.faq details {
+  border: 1px solid #aaa;
+  border-radius: 20px;
+}
+
+.faq summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 2.5rem;
+  cursor: pointer;
+}
+
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq summary::after {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  flex-shrink: 0;
+  border-top: 2px solid;
+  border-right: 2px solid;
+  transform: rotate(-45deg);
+}
+
+.faq summary > h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.faq details[open] > summary {
+  padding-bottom: 1.5rem;
+}
+
+.faq details > p {
+  padding: 0 2.5rem 2.5rem;
+  color: #666;
+  font-size: 1.25rem;
+  line-height: 1.5rem;
+}
+/* ----------------Navid------------ */
 footer {
   width: 100%;
   padding: var(--padding);
