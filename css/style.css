@@ -402,13 +402,12 @@ header > nav > div:last-child > div:last-child {
 
 .features {
   width: 100%;
-  height: 40svh;
+  min-height: 40svh;
   padding: var(--padding);
   margin: var(--margin);
 }
 
 .features-content {
-  height: 100%;
   display: flex;
   gap: 2rem;
 }
@@ -471,13 +470,12 @@ header > nav > div:last-child > div:last-child {
 
 .reviews {
   width: 100%;
-  height: 50svh;
+  min-height: 50svh;
   padding: var(--padding);
   margin: var(--margin);
 }
 
 .reviews-content {
-  height: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -485,6 +483,7 @@ header > nav > div:last-child > div:last-child {
 }
 
 .reviews-content > h2 {
+  text-align: center;
   font-size: 2rem;
   font-weight: 700;
 }
@@ -782,6 +781,42 @@ footer > div:first-child {
     font-size: 10px;
     --padding: 0 4%;
   }
+
+  /* ---------------Navid------------------ */
+  .features-grid,
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reviews-grid {
+    justify-items: center;
+  }
+
+  .about-stats {
+    gap: 0.5rem;
+    margin-inline: 0;
+  }
+
+  .about-stats strong {
+    font-size: 2rem;
+  }
+
+  .faq-content > h2 {
+    font-size: 2rem;
+  }
+
+  .faq summary {
+    padding: 1.5rem;
+  }
+
+  .faq details[open] > summary {
+    padding-bottom: 1rem;
+  }
+
+  .faq details > p {
+    padding: 0 1.5rem 1.5rem;
+  }
+  /* ----------------Navid------------ */
 }
 
 @media only screen and (max-width: 800px) {
@@ -798,6 +833,28 @@ footer > div:first-child {
   .carRentelLogo {
     flex-direction: column;
   }
+
+  /* ---------------Navid------------------ */
+  .about-us {
+    height: auto;
+    padding-block: 2rem;
+  }
+
+  .features,
+  .reviews {
+    min-height: 0;
+    padding-inline: 5%;
+  }
+
+  .features-content {
+    flex-direction: column;
+  }
+
+  .review-card-content {
+    padding: 1.25rem;
+  }
+
+  /* ----------------Navid------------ */
 }
 
 @media only screen and (max-width: 992px) {
