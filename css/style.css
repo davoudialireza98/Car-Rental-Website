@@ -1,6 +1,6 @@
 @font-face {
   font-family: Work Sans;
-  src: url(../assets/font/WorkSans-Regular.ttf) format("truetype");
+  src: url(../assets/font/WorkSans-VariableFont_wght.ttf) format("truetype");
 }
 * {
   padding: 0;
@@ -369,6 +369,294 @@ header > nav > div:last-child > div:last-child {
   color: gray;
   font-weight: bold;
 }
+
+
+/* ---------------Navid------------------ */
+.about-us {
+  width: 100%;
+  height: 30svh;
+  padding: var(--padding);
+  margin: var(--margin);
+}
+.about-us-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-us-content > h2 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.about-us-content > p {
+  font-size: 1.25rem;
+}
+
+.about-us-content > p > span {
+  color: #9B9B9B;
+}
+
+.features {
+  width: 100%;
+  min-height: 40svh;
+  padding: var(--padding);
+  margin: var(--margin);
+}
+
+.features-content {
+  display: flex;
+  gap: 2rem;
+}
+
+.features-title {
+  font-size: 2rem;
+  font-weight: 700;
+  flex: 1;
+}
+
+.features-grid {
+  flex: 2;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.features-item {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.features-item > h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.features-item > p {
+  line-height: 1.5rem;
+}
+
+.about-media {
+  width: 90%;
+  max-width: 970px;
+  margin: 3rem auto;
+}
+
+.about-preview {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2.15;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
+.about-stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 2.5rem 3% 0;
+  font-weight: 600;
+}
+
+.about-stats strong {
+  display: block;
+  color: var(--thirdColor);
+  font-size: 3rem;
+}
+
+.reviews {
+  width: 100%;
+  min-height: 50svh;
+  padding: var(--padding);
+  margin: var(--margin);
+}
+
+.reviews-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.reviews-content > h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 16px;
+  background-color: #F9F9F9;
+  max-width: 350px;
+}
+
+.review-card-content {
+  padding: 2rem;
+  flex: 4;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.review-card-content > i {
+  color: var(--thirdColor);
+  font-size: 32px;
+}
+
+.review-card-avatar {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 64px;
+  height: 64px;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.review-card-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.review-card-content > p {
+  text-align: center;
+}
+
+.review-card-footer {
+  position: relative;
+  margin-top: 64px;
+  flex: 1;
+  background-color: var(--thirdColor);
+  border-radius: 0 0 16px 16px;
+  width: 100%;
+  padding-bottom: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.review-card-footer-content{
+  margin-top: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  align-items: center;
+}
+
+.user-title {
+  color: white;
+  opacity: 60%;
+  font-size: 0.75rem;
+}
+
+.user-name {
+  color: white;
+  font-weight: 600;
+}
+
+.faq {
+  width: 100%;
+  height: auto;
+  padding: 3.75rem 5%;
+  margin: var(--margin);
+}
+
+.faq-content {
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.faq-content > h2 {
+  margin-bottom: 1rem;
+  font-size: 3rem;
+  text-align: center;
+}
+
+.faq-content > div {
+  width: 100%;
+}
+
+.faq details {
+  border: 1px solid #aaa;
+  border-radius: 20px;
+}
+
+.faq summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 2.5rem;
+  cursor: pointer;
+  transition: padding-bottom 0.25s ease;
+}
+
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq summary::after {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  flex-shrink: 0;
+  border-top: 2px solid;
+  border-right: 2px solid;
+  transform: rotate(135deg);
+  transition: transform 0.25s ease;
+}
+
+.faq details[open] > summary::after {
+  transform: rotate(-45deg);
+}
+
+.faq summary > h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.faq details[open] > summary {
+  padding-bottom: 1.5rem;
+}
+
+.faq details > p {
+  padding: 0 2.5rem 2.5rem;
+  color: #666;
+  font-size: 1.25rem;
+  line-height: 1.5rem;
+}
+
+.faq details::details-content {
+  block-size: 0;
+  overflow: hidden;
+  interpolate-size: allow-keywords;
+  transition: block-size 0.25s ease, content-visibility 0.25s allow-discrete;
+}
+
+.faq details[open]::details-content {
+  block-size: auto;
+}
+
+/* ----------------Navid------------ */
 footer {
   width: 100%;
   padding: var(--padding);
@@ -493,6 +781,42 @@ footer > div:first-child {
     font-size: 10px;
     --padding: 0 4%;
   }
+
+  /* ---------------Navid------------------ */
+  .features-grid,
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reviews-grid {
+    justify-items: center;
+  }
+
+  .about-stats {
+    gap: 0.5rem;
+    margin-inline: 0;
+  }
+
+  .about-stats strong {
+    font-size: 2rem;
+  }
+
+  .faq-content > h2 {
+    font-size: 2rem;
+  }
+
+  .faq summary {
+    padding: 1.5rem;
+  }
+
+  .faq details[open] > summary {
+    padding-bottom: 1rem;
+  }
+
+  .faq details > p {
+    padding: 0 1.5rem 1.5rem;
+  }
+  /* ----------------Navid------------ */
 }
 
 @media only screen and (max-width: 800px) {
@@ -509,6 +833,28 @@ footer > div:first-child {
   .carRentelLogo {
     flex-direction: column;
   }
+
+  /* ---------------Navid------------------ */
+  .about-us {
+    height: auto;
+    padding-block: 2rem;
+  }
+
+  .features,
+  .reviews {
+    min-height: 0;
+    padding-inline: 5%;
+  }
+
+  .features-content {
+    flex-direction: column;
+  }
+
+  .review-card-content {
+    padding: 1.25rem;
+  }
+
+  /* ----------------Navid------------ */
 }
 
 @media only screen and (max-width: 992px) {
