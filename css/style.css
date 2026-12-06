@@ -19,6 +19,7 @@
   --margin: 2rem 0;
 }
 header > nav {
+  position: relative;
   width: 100%;
   background-color: var(--primaryColor);
   padding: var(--padding);
@@ -76,6 +77,103 @@ header > nav > div:last-child > div:last-child {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
+}
+.menuBtn {
+  outline: none;
+  border: none;
+  background-color: var(--primaryColor);
+  color: var(--secodaryColor);
+  width: 4rem;
+  height: 4rem;
+  cursor: pointer;
+  font-size: 2rem;
+  font-weight: 700;
+  display: none;
+  transition: all 0.5s ease-in-out;
+}
+.showMenu {
+  transform: translateX(0) !important;
+  opacity: 1 !important;
+}
+.hamburgerMenu {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  box-shadow: 0 0 5px 2px rgba(211, 211, 211, 0.3);
+  transition: all 0.5s ease-in-out;
+  transform: translateX(-100%);
+  opacity: 0;
+}
+.hamburgerMenu > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2% 4%;
+  background-color: var(--primaryColor);
+  width: 50%;
+}
+.hamburgerMenu > ul > li > a {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--secodaryColor);
+  text-wrap: nowrap;
+}
+.modal {
+  position: absolute;
+  z-index: 1000;
+  width:100svw;
+  height: 100svh;
+  background-color: rgba(211, 211, 211, 0.3);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.5s ease-in-out;
+  transform: scale(0);
+  opacity: 0;
+}
+.showModal {
+  transform: scale(1);
+  opacity: 1;
+}
+.modalContent {
+  position: relative;
+  width: 30rem;
+  height: 30rem;
+  padding: 4%;
+  background-color: var(--primaryColor);
+  box-shadow: 0 0 5px 2px rgba(0, 0, 0, 0.5);
+  border-radius: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2rem;
+}
+.modalContent > span {
+  font-size: 3rem;
+  font-weight: 900;
+}
+.modalContent > p {
+  color: var(--thirdColor);
+  opacity: 0.9;
+  text-align: justify;
+}
+.modalContent > button {
+  position: absolute;
+  left: 5%;
+  top: 5%;
+  width: 3rem;
+  height: 3rem;
+  outline: none;
+  border: 1px solid var(--accentColor);
+  border-radius: 1rem;
+  color: var(--secodaryColor);
+  background-color: var(--primaryColor);
+  cursor: pointer;
+}
+.modalContent > button > i {
+  font-size: 1.5rem;
+  font-weight: 700;
 }
 .hero {
   width: 100%;
@@ -750,13 +848,13 @@ footer > div:first-child {
   :root {
     font-size: 9px;
   }
+  .menuBtn {
+    display: inline-block;
+  }
   footer > div:first-child {
     flex-direction: column;
     align-items: center;
     gap: 2rem;
-  }
-  header > nav > ul {
-    display: none;
   }
   .heroContent {
     flex-direction: column;
@@ -787,7 +885,12 @@ footer > div:first-child {
     font-size: 10px;
     --padding: 0 4%;
   }
-
+  .menuBtn {
+    display: inline-block;
+  }
+  header > nav > ul {
+    display: none;
+  }
   /* ---------------Navid------------------ */
   .features-grid,
   .reviews-grid {
@@ -826,9 +929,6 @@ footer > div:first-child {
 }
 
 @media only screen and (min-width: 480px) and (max-width: 800px) {
-  header > nav > div:last-child > div:last-child {
-    display: none;
-  }
   .card {
     width: calc(50% - 1rem);
   }
@@ -864,6 +964,9 @@ footer > div:first-child {
 }
 
 @media only screen and (max-width: 992px) {
+  header > nav > div:last-child > div:last-child {
+    display: none;
+  }
   :root {
     font-size: 12px;
   }
