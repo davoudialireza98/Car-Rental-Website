@@ -120,7 +120,7 @@ header > nav > div:last-child > div:last-child {
 }
 .modal {
   position: absolute;
-  z-index: 1000;
+  z-index: 10000;
   width:100svw;
   height: 100svh;
   background-color: rgba(211, 211, 211, 0.3);
@@ -433,8 +433,8 @@ header > nav > div:last-child > div:last-child {
   display: flex;
   align-items: center;
   justify-content: space-evenly;
-  width: 10rem;
-  height: 5rem;
+  width: 12rem;
+  height: 6rem;
   gap: 1rem;
   background-color: var(--primaryColor);
   border-radius: 1rem;
