@@ -7,7 +7,9 @@ let activeMenu = false;
 closeModalBtn.addEventListener("click", () => {
   modalEl.classList.remove("showModal");
 });
-
+window.addEventListener("scroll", () => {
+  modalEl.classList.remove("showModal");
+});
 setTimeout(() => {
   modalEl.classList.add("showModal");
 }, 3000);
